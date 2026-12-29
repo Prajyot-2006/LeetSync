@@ -12,4 +12,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1667-fix-names-in-a-table](https://github.com/Prajyot-2006/LeetSync/tree/master/1667-fix-names-in-a-table) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Prajyot-2006/LeetSync/tree/master/1757-recyclable-and-low-fat-products) |
 | [1873-calculate-special-bonus](https://github.com/Prajyot-2006/LeetSync/tree/master/1873-calculate-special-bonus) |
+## Array
+|  |
+| ------- |
+| [1920-build-array-from-permutation](https://github.com/Prajyot-2006/LeetSync/tree/master/1920-build-array-from-permutation) |
+## Simulation
+|  |
+| ------- |
+| [1920-build-array-from-permutation](https://github.com/Prajyot-2006/LeetSync/tree/master/1920-build-array-from-permutation) |
 <!---LeetCode Topics End-->
