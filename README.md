@@ -16,8 +16,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/Prajyot-2006/LeetSync/tree/master/1920-build-array-from-permutation) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Prajyot-2006/LeetSync/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Simulation
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/Prajyot-2006/LeetSync/tree/master/1920-build-array-from-permutation) |
+## Hash Table
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Prajyot-2006/LeetSync/tree/master/2053-kth-distinct-string-in-an-array) |
+## String
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Prajyot-2006/LeetSync/tree/master/2053-kth-distinct-string-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Prajyot-2006/LeetSync/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
